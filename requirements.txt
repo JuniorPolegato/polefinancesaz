@@ -1,0 +1,6 @@
+streamlit
+pymssql
+python-dotenv
+rapidfuzz
+azure-storage-blob
+streamlit-scroll-to-top

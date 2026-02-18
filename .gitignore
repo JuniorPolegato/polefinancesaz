@@ -1,0 +1,29 @@
+# Ambiente virtual
+venv/
+.venv/
+
+# Variáveis de ambiente (NUNCA commitar!)
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+
+# Streamlit
+.streamlit/secrets.toml
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Backup
+*.bak
